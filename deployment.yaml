@@ -14,7 +14,7 @@ spec:
       envirnment: dev
   template:
     metadata:
-      selector:
+      labels:
         project: roboshop
         envirnment: dev
     spec:
